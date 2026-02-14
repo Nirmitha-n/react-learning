@@ -36,3 +36,20 @@
     transform: rotate(360deg);
   }
 }
+
+table{
+  border: 1px solid;
+}
+
+img{
+  max-width: 30% ;
+  height: 200px;
+}
+
+.card-title{
+  color: blue;
+}
+
+.text-center{
+  color: brown;
+}
