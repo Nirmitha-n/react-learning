@@ -53,3 +53,19 @@ img{
 .text-center{
   color: brown;
 }
+
+.container{
+  padding: 50px;
+}
+
+thead{
+  background-color: violet;
+  color: tomato;
+}
+
+tr{
+  border: 1px solid violet;
+}
+td{
+  border: 1px solid violet;
+}
